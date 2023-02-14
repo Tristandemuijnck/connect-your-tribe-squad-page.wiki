@@ -1,1 +1,2 @@
-a
+# Mappenstructuur
+Ik ben de bouwfase begonnen met het maken van een goede mappenstructuur. Hierbij was het van belang dat de folders goed ingedeeld zijn, zoals de public folder met de assets, styling en scripts.
