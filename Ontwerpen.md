@@ -33,3 +33,11 @@ In deze breakdownschets heb ik de data die uit de API wordt gehaald een blauwe k
 
 ## HiFi
 Ten slotte heb ik van de schets hierboven een HiFi schets gemaakt.
+
+| <img src="https://user-images.githubusercontent.com/43402897/218786540-5c1abf10-2d59-4fa7-830a-48feaf3add93.png" width=600> |
+|:--:|
+|*Desktop*|
+
+| <img src="https://user-images.githubusercontent.com/43402897/218786585-44b3ce3a-ec9d-439d-a79f-55eb027d4240.png" width=500> |
+|:--:|
+|*Mobile*|
