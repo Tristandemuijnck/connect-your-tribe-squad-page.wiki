@@ -3,14 +3,33 @@ Tijdens het ontwerpen van de website voor dit project heb ik een aantal schetsen
 
 ## LoFi
 
-## Schets 1
-![Squadpage](https://user-images.githubusercontent.com/43402897/218753996-b42deac6-0de9-476d-8d4d-ab4960256571.png)
+### Schets 1
+| <img src="https://user-images.githubusercontent.com/43402897/218753996-b42deac6-0de9-476d-8d4d-ab4960256571.png" height=400> |
+|:--:|
+|*Full lay-out*|
 
-## Schets 2
-![Squadpage2](https://user-images.githubusercontent.com/43402897/218754065-8a4385ac-7021-4184-9745-285eb50b1066.png)
+### Schets 2
+| <img src="https://user-images.githubusercontent.com/43402897/218754065-8a4385ac-7021-4184-9745-285eb50b1066.png" height=400> |
+|:--:|
+|*Full lay-out*|
 
-## Schets 3
-![Squadpage3](https://user-images.githubusercontent.com/43402897/218754105-81128c13-3209-4b79-9c85-32397a8c0517.png)
+### Schets 3
+| <img src="https://user-images.githubusercontent.com/43402897/218754105-81128c13-3209-4b79-9c85-32397a8c0517.png" height=400> |
+|:--:|
+|*Full lay-out*|
 
-## Schets 4
-![Squadpage4](https://user-images.githubusercontent.com/43402897/218754192-c3d8dab1-71c3-4550-83f5-ab91834f5df4.png)
+### Schets 4
+| <img src="https://user-images.githubusercontent.com/43402897/218754192-c3d8dab1-71c3-4550-83f5-ab91834f5df4.png" height=400> | <img src="https://user-images.githubusercontent.com/43402897/218757754-ac751dde-475a-4ea8-ac7e-298329f4836f.png" height=400> |
+|:--:|:--:|
+|*Full lay-out*|*Separated Card*|
+
+## Breakdown
+Ik heb uiteindelijk voor schets 4 gekozen. Deze heb ik verder uitgewerkt met een breakdown schets.
+In deze breakdownschets heb ik de data die uit de API wordt gehaald een blauwe kleur gegeven.
+
+| <img src="https://user-images.githubusercontent.com/43402897/218768537-f106ee9a-5339-4e7e-9f6e-95ffbe2af6d4.png" height=500> |
+|:--:|
+|*Breakdown*|
+
+## HiFi
+Ten slotte heb ik van de schets hierboven een HiFi schets gemaakt.
