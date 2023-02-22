@@ -30,5 +30,27 @@ Als alle elementen op hun plek staan begin ik met de styling van de website volg
 
 <img src="https://user-images.githubusercontent.com/43402897/220774310-7b0e7b47-5f40-4083-9090-7cc7ebcaff95.png" height="500">
 
+## Api call
+Vervolgens ben ik aan de slag gegaan met het ophalen van benodigde data met een API call. Als response krijg ik een JSON object terug die ik vervolgens in mijn EJS bestand kan gebruiken voor het displayen van specifieke data zoals naam, squad, rol etc.
 
+![image](https://user-images.githubusercontent.com/43402897/220776088-b9b29200-9319-4676-ba3a-e65717db325c.png)
+
+<img src="https://user-images.githubusercontent.com/43402897/220776164-5540d07b-2d2a-454a-994b-1cf1cec58d52.png" width="700">
+
+## HTML dynamisch maken
+Nu ik de data in JSON format heb, kan ik mijn HTML vervangen met een dynamische elementen. Dit houdt in dat ik een loop gebruik om een element zo vaak als nodig te laten printen. Staan er 10 personen in de JSON file, dan komen er 10 elementen bij. Staan er 6, dan komen er 6 elementen bij enz.
+
+<img src="https://user-images.githubusercontent.com/43402897/220776771-74a30808-6f47-4a8e-bf4b-1f11a33463f5.png" width="600">
+
+## Data sorteren
+Het kan lastig zijn om een specifiek persoon te vinden. Daarom maak ik een filter optie, om preciezer op zoek te gaan naar een persoon.
+
+Ik maak een aparte partial aan voor het filter, omdat ik deze op meerdere pages gebruik. Hierin staat een formulier met de verschillende filter opties.
+Dit formulier wordt vervolgens naar de index.js file gestuurd voor verwerking. Tijdens het submitten van het formulier wordt er een url gegenereerd die wordt gebruikt om de juiste data op te vragen van de API. Dit doe ik door een method="get" toe te voegen aan het formulier.
+
+![image](https://user-images.githubusercontent.com/43402897/220777599-b163dc89-638e-49d7-853c-a7f447a1dc88.png)
+
+Vervolgens heb ik meerdere checks gemaakt om te kijken welke checkbox precies is aangevinkt en welke niet. 
+
+<img src="https://user-images.githubusercontent.com/43402897/220777903-5865bea1-287f-46b8-bb65-aabcf1db8dba.png" width="600">
 
