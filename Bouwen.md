@@ -54,3 +54,10 @@ Vervolgens heb ik meerdere checks gemaakt om te kijken welke checkbox precies is
 
 <img src="https://user-images.githubusercontent.com/43402897/220777903-5865bea1-287f-46b8-bb65-aabcf1db8dba.png" width="600">
 
+## Allround Responsiveness
+Ten slotte heb ik op een aantal punten CSS aangepast om ervoor te zorgen dat de website er op alle schermformaten goed uit ziet, en goed te gebruiken is.
+
+![image](https://user-images.githubusercontent.com/43402897/220778440-b2fd0a32-cb4d-4f48-a4a3-519b03e29ae0.png)
+![image](https://user-images.githubusercontent.com/43402897/220778518-1ec4451d-74f2-45e0-b021-0231866feb37.png)
+![image](https://user-images.githubusercontent.com/43402897/220778767-fcf3ba3e-3059-4ba9-a52c-2cd7508bedbf.png)
+
